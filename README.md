@@ -30,3 +30,13 @@ The site loads `data/rides.csv`, so it must be served over HTTP (opening the fil
 - Offer a Ride and Contact forms with HTML5 and JavaScript validation
 - Statistics: summary cards and top 6 popular routes
 - Fare-split calculator based on distance, cost per km and passengers
+
+## Data cleaning (Module 1)
+
+1. Started from the "Raw Data" sheet (68 rows with duplicates and lowercase days).
+2. Removed duplicate rides, leaving 64 unique records.
+3. Fixed day names to proper case (for example "monday" to "Monday").
+4. Copied the clean rows into the "Register" sheet as an Excel table named `Rides`.
+5. Added drop-down lists (data validation) for Area and Day.
+6. Built two PivotTables from the Register: "Pivot by Area" and "Pivot by Day" (count of rides).
+7. Exported the Register as `data/rides.csv` for the website.
