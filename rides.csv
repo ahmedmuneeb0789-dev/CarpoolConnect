@@ -1,0 +1,65 @@
+ID,Route,Area,Day,Time,Seats,Fare,Contact
+1,Shah Rukn-e-Alam to Air University,Shah Rukn-e-Alam,Tuesday,13:30,1,150,0300-5550000
+2,Cantt to Air University,Cantt,Friday,07:30,3,120,0300-5550001
+3,New Multan to Air University,New Multan,Monday,16:00,2,135,0300-5550002
+4,Cantt to Air University,Cantt,Monday,13:30,4,120,0300-5550003
+5,Cantt to Air University,Cantt,Tuesday,07:30,4,120,0300-5550004
+6,Cantt to Air University,Cantt,Friday,07:30,2,120,0300-5550005
+7,Model Town to Air University,Model Town,Saturday,16:00,1,165,0300-5550006
+8,New Multan to Air University,New Multan,Friday,13:30,1,135,0300-5550007
+9,Gulgasht to Air University,Gulgasht,Monday,16:00,2,90,0300-5550008
+10,Shah Rukn-e-Alam to Air University,Shah Rukn-e-Alam,Thursday,08:00,1,150,0300-5550009
+11,New Multan to Air University,New Multan,Wednesday,16:00,2,135,0300-5550010
+12,Cantt to Air University,Cantt,Friday,16:00,2,120,0300-5550011
+13,Shah Rukn-e-Alam to Air University,Shah Rukn-e-Alam,Monday,16:00,1,150,0300-5550012
+14,New Multan to Air University,New Multan,Monday,16:00,2,135,0300-5550013
+15,Bosan Road to Air University,Bosan Road,Saturday,16:00,4,75,0300-5550014
+16,Shah Rukn-e-Alam to Air University,Shah Rukn-e-Alam,Thursday,16:00,4,150,0300-5550015
+17,Shah Rukn-e-Alam to Air University,Shah Rukn-e-Alam,Wednesday,08:00,2,150,0300-5550016
+18,Model Town to Air University,Model Town,Tuesday,07:30,3,165,0300-5550017
+19,New Multan to Air University,New Multan,Thursday,08:30,4,135,0300-5550018
+20,Shah Rukn-e-Alam to Air University,Shah Rukn-e-Alam,Friday,07:30,1,150,0300-5550019
+21,New Multan to Air University,New Multan,Thursday,08:00,3,135,0300-5550020
+22,Gulgasht to Air University,Gulgasht,Thursday,13:30,1,90,0300-5550021
+23,Model Town to Air University,Model Town,Monday,16:00,3,165,0300-5550022
+24,Shah Rukn-e-Alam to Air University,Shah Rukn-e-Alam,Saturday,08:30,4,150,0300-5550023
+25,New Multan to Air University,New Multan,Thursday,07:30,1,135,0300-5550024
+26,Shah Rukn-e-Alam to Air University,Shah Rukn-e-Alam,Thursday,17:00,1,150,0300-5550025
+27,Cantt to Air University,Cantt,Saturday,17:00,3,120,0300-5550026
+28,Model Town to Air University,Model Town,Friday,17:00,4,165,0300-5550027
+29,Shah Rukn-e-Alam to Air University,Shah Rukn-e-Alam,Saturday,13:30,3,150,0300-5550028
+30,Cantt to Air University,Cantt,Thursday,08:30,2,120,0300-5550029
+31,New Multan to Air University,New Multan,Monday,13:30,1,135,0300-5550030
+32,Gulgasht to Air University,Gulgasht,Wednesday,08:00,2,90,0300-5550031
+33,Bosan Road to Air University,Bosan Road,Thursday,13:30,1,75,0300-5550032
+34,Gulgasht to Air University,Gulgasht,Thursday,13:30,3,90,0300-5550033
+35,Gulgasht to Air University,Gulgasht,Thursday,16:00,3,90,0300-5550034
+36,Model Town to Air University,Model Town,Thursday,08:30,4,165,0300-5550035
+37,Gulgasht to Air University,Gulgasht,Tuesday,07:30,2,90,0300-5550036
+38,Gulgasht to Air University,Gulgasht,Tuesday,17:00,2,90,0300-5550037
+39,Cantt to Air University,Cantt,Thursday,16:00,2,120,0300-5550038
+40,Shah Rukn-e-Alam to Air University,Shah Rukn-e-Alam,Wednesday,07:30,2,150,0300-5550039
+41,Bosan Road to Air University,Bosan Road,Friday,08:30,3,75,0300-5550040
+42,Gulgasht to Air University,Gulgasht,Saturday,16:00,1,90,0300-5550041
+43,Bosan Road to Air University,Bosan Road,Saturday,16:00,4,75,0300-5550042
+44,Bosan Road to Air University,Bosan Road,Thursday,13:30,1,75,0300-5550043
+45,Bosan Road to Air University,Bosan Road,Saturday,13:30,1,75,0300-5550044
+46,Gulgasht to Air University,Gulgasht,Monday,08:00,4,90,0300-5550045
+47,Gulgasht to Air University,Gulgasht,Monday,08:30,1,90,0300-5550046
+48,Cantt to Air University,Cantt,Monday,16:00,2,120,0300-5550047
+49,New Multan to Air University,New Multan,Monday,08:30,1,135,0300-5550048
+50,Cantt to Air University,Cantt,Tuesday,16:00,4,120,0300-5550049
+51,Gulgasht to Air University,Gulgasht,Saturday,08:30,3,90,0300-5550050
+52,New Multan to Air University,New Multan,Wednesday,13:30,1,135,0300-5550051
+53,Cantt to Air University,Cantt,Thursday,13:30,4,120,0300-5550052
+54,Bosan Road to Air University,Bosan Road,Wednesday,07:30,2,75,0300-5550053
+55,Cantt to Air University,Cantt,Saturday,08:30,3,120,0300-5550054
+56,Bosan Road to Air University,Bosan Road,Saturday,08:00,1,75,0300-5550055
+57,Gulgasht to Air University,Gulgasht,Friday,08:30,2,90,0300-5550056
+58,Model Town to Air University,Model Town,Friday,07:30,3,165,0300-5550057
+59,Model Town to Air University,Model Town,Monday,17:00,3,165,0300-5550058
+60,New Multan to Air University,New Multan,Wednesday,08:00,3,135,0300-5550059
+61,Gulgasht to Air University,Gulgasht,Friday,16:00,3,90,0300-5550060
+62,Model Town to Air University,Model Town,Tuesday,16:00,2,165,0300-5550061
+63,Gulgasht to Air University,Gulgasht,Thursday,17:00,2,90,0300-5550062
+64,Gulgasht to Air University,Gulgasht,Friday,13:30,3,90,0300-5550063
